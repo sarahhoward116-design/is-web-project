@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+background-color: #f4fbf7; 
+}/* very light green background */
+
+/* Navbar */
+.navbar {
+    background-color: #3a6c58 !important; /* dark red */
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(to right, #a8d5ba, #cdeee0);
+    color: #2f4f3e; /* dark green text */
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Section styling */
+.section {
+    padding: 40px 20px;
+}
+
+/* Buttons (if you add any later) */
+.btn-custom {
+    background-color: #2e6050;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-custom:hover {
+    background-color: #174633;
+}
+.title-box {
+    border: 3px solid #a8d5ba;
+    padding: 20px 30px;
+    display: inline-block;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+h1, h2 {
+    color: #355f4a;
+}
+h2 {
+    color: #355f4a;
+    margin-top: 25px;
+}
+
+ul {
+    margin-top: 10px;
+}
+.school {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #355f4a;
+    margin-bottom: 5px;
+}
+
+.school::before {
+    content: "• ";
+}
+
+.school::after {
+    content: " •";
+}
+.job-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #355f4a;
+    margin-bottom: 5px;
+}
+
+.job-title::before {
+    content: "• ";
+}
+
+.job-title::after {
+    content: " •";
+}

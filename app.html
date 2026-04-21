@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Generator</title>
+
+    <style>
+        body {
+            font-family: Georgia, serif;
+            text-align: center;
+            background-color: #fdf6f9;
+            padding: 50px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #e8b4c7;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📚 Book Recommendation Generator</h1>
+
+    <button onclick="generateBook()">Get a Recommendation</button>
+
+    <div id="result"></div>
+
+    <script>
+        function generateBook() {
+            const books = [
+                "You should read Throne of Glass!",
+                "Try Once Upon a Broken Heart!",
+                "Go read The Selection Series!",
+                "Pick up Red Queen!",
+                "You should read Edenbrooke!",
+                "Try Caraval!",
+                "Go read An Ember in the Ashes!",
+                "Read The Kiss of Deception!",
+                "Pick up Six of Crows!",
+                "You should read A Good Girls Guide to Murder!",
+                "Try Divine Rivals!",
+                "Read The Cruel Prince!"
+            ];
+
+            const randomIndex = Math.floor(Math.random() * books.length);
+            document.getElementById("result").innerText = books[randomIndex];
+        }
+    </script>
+
+</body>
+</html>
